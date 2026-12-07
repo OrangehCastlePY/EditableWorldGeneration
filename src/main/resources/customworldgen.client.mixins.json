@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.customworldgen.mixin.client",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "CreateWorldScreenLiveMixin",
+    "CreateWorldScreenWorldTabMixin",
+    "WorldCreationUiStateMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

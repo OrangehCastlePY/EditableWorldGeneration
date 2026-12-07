@@ -1,0 +1,20 @@
+[19:30:58] [Test worker/INFO]: Category column click at 116.0,73.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,41.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,73.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column row 1 is CAVES (selectable)
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,73.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column row 1 is CAVES (selectable)
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,95.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column row 2 is BIOMES (selectable)
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,117.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column row 3 is VEGETATION (selectable)
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,139.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column row 4 is ORES (selectable)
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,161.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column row 5 is STRUCTURES (selectable)
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,183.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column row 6 is FEATURES (selectable)
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,205.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column row 7 is BLOCKS (selectable)
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,51.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column row 0 is TERRAIN (already shown)

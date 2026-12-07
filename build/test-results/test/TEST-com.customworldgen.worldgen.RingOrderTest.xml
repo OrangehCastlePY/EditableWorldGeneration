@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.customworldgen.worldgen.RingOrderTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-10-16T17:30:58.665Z" hostname="Orangehs-MacBook-Air.local" time="0.005">
+  <properties/>
+  <testcase name="noChunkIsRebuiltTwice()" classname="com.customworldgen.worldgen.RingOrderTest" time="0.001"/>
+  <testcase name="theSweepStopsAtTheViewDistance()" classname="com.customworldgen.worldgen.RingOrderTest" time="0.001"/>
+  <testcase name="overlappingPlayersDoNotDuplicateWork()" classname="com.customworldgen.worldgen.RingOrderTest" time="0.001"/>
+  <testcase name="everyRingIsFinishedBeforeTheNextBegins()" classname="com.customworldgen.worldgen.RingOrderTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

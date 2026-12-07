@@ -1,0 +1,77 @@
+{
+  "minecraft:recipes/transportation/mangrove_boat": {
+    "criteria": {
+      "in_water": "2026-08-13 18:54:33 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-08-13 18:52:52 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/acacia_boat": {
+    "criteria": {
+      "in_water": "2026-08-13 18:54:33 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/cherry_boat": {
+    "criteria": {
+      "in_water": "2026-08-13 18:54:33 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:old_growth_birch_forest": "2026-08-13 18:53:21 +0200",
+      "minecraft:beach": "2026-08-13 18:52:53 +0200",
+      "minecraft:dark_forest": "2026-08-13 18:53:32 +0200",
+      "minecraft:forest": "2026-08-13 18:52:57 +0200",
+      "minecraft:ocean": "2026-08-13 18:53:00 +0200",
+      "minecraft:river": "2026-08-13 18:53:12 +0200",
+      "minecraft:birch_forest": "2026-08-13 18:53:28 +0200",
+      "minecraft:dripstone_caves": "2026-08-13 18:56:20 +0200",
+      "minecraft:plains": "2026-08-13 18:54:10 +0200"
+    },
+    "done": false
+  },
+  "minecraft:recipes/transportation/bamboo_raft": {
+    "criteria": {
+      "in_water": "2026-08-13 18:54:33 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_boat": {
+    "criteria": {
+      "in_water": "2026-08-13 18:54:33 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_boat": {
+    "criteria": {
+      "in_water": "2026-08-13 18:54:33 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/oak_boat": {
+    "criteria": {
+      "in_water": "2026-08-13 18:54:33 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_boat": {
+    "criteria": {
+      "in_water": "2026-08-13 18:54:33 +0200"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_boat": {
+    "criteria": {
+      "in_water": "2026-08-13 18:54:33 +0200"
+    },
+    "done": true
+  },
+  "DataVersion": 3955
+}

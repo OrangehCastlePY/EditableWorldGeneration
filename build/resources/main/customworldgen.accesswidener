@@ -1,0 +1,9 @@
+accessWidener	v2	named
+
+# The custom generator is a thin layer over vanilla noise generation — it hands the superclass
+# rewritten noise settings and a filtered biome source instead of reimplementing terrain.
+extendable	class	net/minecraft/world/level/levelgen/NoiseBasedChunkGenerator
+
+# Re-spacing structures needs the placement's salt to reproduce vanilla's grid maths. It is
+# protected on the superclass, which @Shadow cannot reach from a mixin on the subclass.
+accessible	method	net/minecraft/world/level/levelgen/structure/placement/StructurePlacement	salt	()I

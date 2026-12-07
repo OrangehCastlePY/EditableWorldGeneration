@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.customworldgen.rules.CustomRulesCodecTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-10-16T17:30:58.598Z" hostname="Orangehs-MacBook-Air.local" time="0.047">
+  <properties/>
+  <testcase name="malformedJsonReportsAnErrorInsteadOfThrowing()" classname="com.customworldgen.rules.CustomRulesCodecTest" time="0.001"/>
+  <testcase name="partialFileKeepsStatedValuesAndDefaultsTheRest()" classname="com.customworldgen.rules.CustomRulesCodecTest" time="0.025"/>
+  <testcase name="outOfRangeValuesAreClamped()" classname="com.customworldgen.rules.CustomRulesCodecTest" time="0.003"/>
+  <testcase name="legacySingleDimensionFileImportsAsOverworld()" classname="com.customworldgen.rules.CustomRulesCodecTest" time="0.001"/>
+  <testcase name="eachDimensionOffersOnlyItsOwnContent()" classname="com.customworldgen.rules.CustomRulesCodecTest" time="0.001"/>
+  <testcase name="copyIsIndependentOfTheOriginal()" classname="com.customworldgen.rules.CustomRulesCodecTest" time="0.001"/>
+  <testcase name="missingFieldsFallBackToDefaults()" classname="com.customworldgen.rules.CustomRulesCodecTest" time="0.0"/>
+  <testcase name="dimensionDefaultsMatchVanillaSeaLevels()" classname="com.customworldgen.rules.CustomRulesCodecTest" time="0.0"/>
+  <testcase name="eachDimensionRoundTripsIndependently()" classname="com.customworldgen.rules.CustomRulesCodecTest" time="0.006"/>
+  <testcase name="blockRulesRoundTripAndStayEmptyByDefault()" classname="com.customworldgen.rules.CustomRulesCodecTest" time="0.003"/>
+  <testcase name="roundTripsEveryCategory()" classname="com.customworldgen.rules.CustomRulesCodecTest" time="0.002"/>
+  <testcase name="resettingATabRestoresThatDimensionsDefaults()" classname="com.customworldgen.rules.CustomRulesCodecTest" time="0.0"/>
+  <testcase name="everyRuleIsOfferedSomewhere()" classname="com.customworldgen.rules.CustomRulesCodecTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

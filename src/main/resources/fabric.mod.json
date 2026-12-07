@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "customworldgen",
+  "version": "${version}",
+  "name": "Custom World Generation",
+  "description": "Adds a 'Custom' world type with a full world-generation rules editor, a spinning live preview, and settings import/export.",
+  "authors": [
+    "orangehcastle"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "icon": "assets/customworldgen/icon.png",
+  "entrypoints": {
+    "main": [
+      "com.customworldgen.CustomWorldGen"
+    ],
+    "client": [
+      "com.customworldgen.client.CustomWorldGenClient"
+    ]
+  },
+  "accessWidener": "customworldgen.accesswidener",
+  "mixins": [
+    "customworldgen.mixins.json",
+    {
+      "config": "customworldgen.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,88 @@
+plugins {
+    id 'fabric-loom' version "${loom_version}"
+    id 'java'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    // Minecraft version in the file name: every supported version builds from its own branch to the
+    // same build/libs path, so without this each port would overwrite the last one's jar.
+    archivesName = "${project.archives_base_name}-mc${project.minecraft_version}"
+}
+
+repositories {
+    maven { url = 'https://maven.fabricmc.net/' }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    // Official Mojang mappings: names match Mojang's own source, which keeps the
+    // deep worldgen/GUI code we touch readable and makes porting to later
+    // versions far less painful than chasing community mapping churn.
+    // 26.x ships unobfuscated, so official already holds the real names and this is simply the
+    // identity mapping. Loom still requires a mappings dependency, and with useIntermediateMappings
+    // off (its default once it detects an unobfuscated version) no intermediary namespace is needed.
+    mappings files("mappings/unobfuscated-mappings-v2.jar")
+
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+
+    testImplementation platform('org.junit:junit-bom:5.10.2')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+test {
+    useJUnitPlatform()
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') {
+        expand 'version': project.version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 25
+    it.options.encoding = 'UTF-8'
+}
+
+java {
+    // No sources jar on this branch: remapping sources needs a "named" namespace that an
+    // unobfuscated version does not have, and it is not needed to ship the mod.
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+/**
+ * Collects the finished jar into a top-level `dist/` folder.
+ *
+ * `dist/` is gitignored, which is what makes this work across branches: git leaves ignored files
+ * alone when switching, so jars from every version build up there instead of `build/` being wiped
+ * out from under them. Building each branch once leaves the full set side by side.
+ */
+tasks.register('collectJar', Copy) {
+    dependsOn tasks.named('remapJar')
+    from tasks.named('remapJar')
+    into rootProject.file('dist')
+}
+
+tasks.named('build') {
+    finalizedBy 'collectJar'
+}
+
+loom {
+    accessWidenerPath = file('src/main/resources/customworldgen.accesswidener')
+
+    runs {
+        client {
+            // Worldgen previews build meshes off-thread; give the dev client headroom.
+            vmArgs '-Xmx4G'
+        }
+    }
+}

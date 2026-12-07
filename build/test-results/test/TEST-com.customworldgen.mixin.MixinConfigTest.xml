@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.customworldgen.mixin.MixinConfigTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-10-16T17:30:58.514Z" hostname="Orangehs-MacBook-Air.local" time="0.08">
+  <properties/>
+  <testcase name="everyMixinMatchesItsTargetKind()" classname="com.customworldgen.mixin.MixinConfigTest" time="0.029"/>
+  <testcase name="everyMixinClassIsListed()" classname="com.customworldgen.mixin.MixinConfigTest" time="0.005"/>
+  <testcase name="everyListedMixinExists()" classname="com.customworldgen.mixin.MixinConfigTest" time="0.009"/>
+  <testcase name="everyInjectedMethodExists()" classname="com.customworldgen.mixin.MixinConfigTest" time="0.033"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

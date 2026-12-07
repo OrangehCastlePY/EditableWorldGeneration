@@ -1,0 +1,6 @@
+/gamemode spectator
+/gamemode creative
+/kill @e[type=minecraft:ender_dragon
+/kill @e[type=minecraft:ender_dragon]
+/locate biome minecraft:plains
+/tp @s -962 120 -553

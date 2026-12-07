@@ -1,0 +1,16 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-08-13 17:23:52 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:stony_shore": "2026-08-13 17:24:01 +0200",
+      "minecraft:plains": "2026-08-13 17:23:53 +0200"
+    },
+    "done": false
+  },
+  "DataVersion": 3465
+}

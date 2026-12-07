@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "package": "com.customworldgen.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "BlockPredicateFilterMixin",
+    "BlockStateBaseMixin",
+    "ChunkGeneratorStructureStateMixin",
+    "ChunkMapMixin",
+    "FeaturePlacerMixin",
+    "NoiseBasedChunkGeneratorMixin",
+    "RandomSpreadStructurePlacementMixin",
+    "RarityFilterMixin",
+    "WorldCarverMixin",
+    "WorldGenRegionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

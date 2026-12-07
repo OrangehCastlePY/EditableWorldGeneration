@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.customworldgen.client.gui.TabColumnTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-10-16T17:30:58.402Z" hostname="Orangehs-MacBook-Air.local" time="0.09">
+  <properties/>
+  <testcase name="clicksOutsideThePanelAreNotTaken()" classname="com.customworldgen.client.gui.TabColumnTest" time="0.078"/>
+  <testcase name="clickingARowSelectsThatCategory()" classname="com.customworldgen.client.gui.TabColumnTest" time="0.001"/>
+  <testcase name="everyCategoryCanBeReached()" classname="com.customworldgen.client.gui.TabColumnTest" time="0.006"/>
+  <testcase name="clickingTheSelectedRowDoesNothing()" classname="com.customworldgen.client.gui.TabColumnTest" time="0.001"/>
+  <system-out><![CDATA[[19:30:58] [Test worker/INFO]: Category column click at 116.0,73.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,41.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,73.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column row 1 is CAVES (selectable)
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,73.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column row 1 is CAVES (selectable)
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,95.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column row 2 is BIOMES (selectable)
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,117.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column row 3 is VEGETATION (selectable)
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,139.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column row 4 is ORES (selectable)
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,161.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column row 5 is STRUCTURES (selectable)
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,183.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column row 6 is FEATURES (selectable)
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,205.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column row 7 is BLOCKS (selectable)
+[19:30:58] [Test worker/INFO]: Category column click at 28.0,51.0 — panel x 8..106, y 46..246, scroll 0
+[19:30:58] [Test worker/INFO]: Category column row 0 is TERRAIN (already shown)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

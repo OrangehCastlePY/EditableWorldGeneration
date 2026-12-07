@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.customworldgen.LanguageFileTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-10-16T17:30:53.708Z" hostname="Orangehs-MacBook-Air.local" time="4.616">
+  <properties/>
+  <testcase name="everyCategoryHasATitle()" classname="com.customworldgen.LanguageFileTest" time="0.004"/>
+  <testcase name="everyRuleHasALabelAndTooltip()" classname="com.customworldgen.LanguageFileTest" time="0.01"/>
+  <testcase name="worldTypeIsNamed()" classname="com.customworldgen.LanguageFileTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
